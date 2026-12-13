@@ -1,0 +1,13 @@
+h1 {
+    color: red;
+}
+
+h2 {
+    color: red;
+}
+
+ul {
+    border: 3px solid darkred;
+    display: inline-block;
+    background-color: red;
+}

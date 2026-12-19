@@ -1,14 +1,13 @@
 h1 {
     color: red;
+    background-color: lightcoral;
 }
 
 h2 {
     color: red;
 }
 
-div.project {
-border: 3px solid darkred;
-border-radius: 5px;
-display: inline-block;
-background-color: red;
+div.fotos {
+    border: 3px solid red;
+    display: inline-block;
 }

@@ -1,3 +1,7 @@
+body {
+    background-color: rgba(0, 0, 0, 0.377);
+}
+
 h1 {
     color: red;
 }
@@ -10,13 +14,17 @@ ul {
     display: inline-block;
 }
 
-main {
-    background-color: lightcoral;
-}
+
 
 h3.contact {
     color: red;
 }
 
+p {
+    color: white;
+}
 
+p.email {
+    color: white;
+}
 

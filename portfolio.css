@@ -1,6 +1,10 @@
+
+body {
+    background-color: rgba(0, 0, 0, 0.377);
+}
+
 h1 {
     color: red;
-    background-color: lightcoral;
 }
 
 h2 {
